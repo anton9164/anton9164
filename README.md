@@ -1,4 +1,4 @@
-# Hi, I'm Anton 👋
+# Hi, I'm Anton 
 
 **Networking • Linux • Python • Cybersecurity**
 
